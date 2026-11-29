@@ -140,6 +140,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Quirklogics/leet-daily/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2076-process-restricted-friend-requests](https://github.com/Quirklogics/leet-daily/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -203,4 +204,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Quirklogics/leet-daily/tree/main/3934-smallest-unique-subarray/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Quirklogics/leet-daily/tree/main/2076-process-restricted-friend-requests/) | Hard |
 <!---LeetCode Topics End-->
