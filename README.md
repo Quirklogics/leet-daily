@@ -63,6 +63,7 @@
 | [0085-maximal-rectangle](https://github.com/Quirklogics/leet-daily/tree/main/0085-maximal-rectangle/) | Hard |
 | [0907-sum-of-subarray-minimums](https://github.com/Quirklogics/leet-daily/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Quirklogics/leet-daily/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Quirklogics/leet-daily/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Quirklogics/leet-daily/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/Quirklogics/leet-daily/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Quirklogics/leet-daily/tree/main/3693-climbing-stairs-ii/) | Medium |
@@ -134,6 +135,7 @@
 | [0389-find-the-difference](https://github.com/Quirklogics/leet-daily/tree/main/0389-find-the-difference/) | Easy |
 | [0394-decode-string](https://github.com/Quirklogics/leet-daily/tree/main/0394-decode-string/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Quirklogics/leet-daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Quirklogics/leet-daily/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Quirklogics/leet-daily/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Quirklogics/leet-daily/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Quirklogics/leet-daily/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
@@ -167,6 +169,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Quirklogics/leet-daily/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Quirklogics/leet-daily/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Quirklogics/leet-daily/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Quirklogics/leet-daily/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
