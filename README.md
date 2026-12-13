@@ -143,6 +143,7 @@
 | [0394-decode-string](https://github.com/Quirklogics/leet-daily/tree/main/0394-decode-string/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Quirklogics/leet-daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Quirklogics/leet-daily/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/Quirklogics/leet-daily/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Quirklogics/leet-daily/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Quirklogics/leet-daily/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Quirklogics/leet-daily/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
