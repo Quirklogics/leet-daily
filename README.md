@@ -15,6 +15,7 @@
 | [0622-design-circular-queue](https://github.com/Quirklogics/leet-daily/tree/main/0622-design-circular-queue/) | Medium |
 | [0739-daily-temperatures](https://github.com/Quirklogics/leet-daily/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/Quirklogics/leet-daily/tree/main/0907-sum-of-subarray-minimums/) | Medium |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/Quirklogics/leet-daily/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Quirklogics/leet-daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Quirklogics/leet-daily/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Quirklogics/leet-daily/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
@@ -128,6 +129,7 @@
 | ------- | ------- |
 | [0389-find-the-difference](https://github.com/Quirklogics/leet-daily/tree/main/0389-find-the-difference/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Quirklogics/leet-daily/tree/master/0496-next-greater-element-i) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/Quirklogics/leet-daily/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Quirklogics/leet-daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Quirklogics/leet-daily/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Quirklogics/leet-daily/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
@@ -143,6 +145,7 @@
 | ------- | ------- |
 | [0389-find-the-difference](https://github.com/Quirklogics/leet-daily/tree/main/0389-find-the-difference/) | Easy |
 | [0394-decode-string](https://github.com/Quirklogics/leet-daily/tree/main/0394-decode-string/) | Medium |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/Quirklogics/leet-daily/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Quirklogics/leet-daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Quirklogics/leet-daily/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Quirklogics/leet-daily/tree/main/1844-replace-all-digits-with-characters/) | Easy |
@@ -176,6 +179,7 @@
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/Quirklogics/leet-daily/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/Quirklogics/leet-daily/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
