@@ -20,6 +20,7 @@
 | [1267-count-servers-that-communicate](https://github.com/Quirklogics/leet-daily/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Quirklogics/leet-daily/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Quirklogics/leet-daily/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [1470-shuffle-the-array](https://github.com/Quirklogics/leet-daily/tree/main/1470-shuffle-the-array/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Quirklogics/leet-daily/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Quirklogics/leet-daily/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Quirklogics/leet-daily/tree/main/2295-replace-elements-in-an-array/) | Medium |
