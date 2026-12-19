@@ -22,6 +22,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/Quirklogics/leet-daily/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1470-shuffle-the-array](https://github.com/Quirklogics/leet-daily/tree/main/1470-shuffle-the-array/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Quirklogics/leet-daily/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Quirklogics/leet-daily/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Quirklogics/leet-daily/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Quirklogics/leet-daily/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Quirklogics/leet-daily/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -154,6 +155,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Quirklogics/leet-daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Quirklogics/leet-daily/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Quirklogics/leet-daily/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Quirklogics/leet-daily/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Quirklogics/leet-daily/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Quirklogics/leet-daily/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Quirklogics/leet-daily/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -283,6 +285,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Quirklogics/leet-daily/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Quirklogics/leet-daily/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
