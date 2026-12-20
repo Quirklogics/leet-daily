@@ -23,6 +23,7 @@
 | [1470-shuffle-the-array](https://github.com/Quirklogics/leet-daily/tree/main/1470-shuffle-the-array/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Quirklogics/leet-daily/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Quirklogics/leet-daily/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/Quirklogics/leet-daily/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Quirklogics/leet-daily/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Quirklogics/leet-daily/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Quirklogics/leet-daily/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -110,6 +111,7 @@
 | [0496-next-greater-element-i](https://github.com/Quirklogics/leet-daily/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Quirklogics/leet-daily/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/Quirklogics/leet-daily/tree/main/0907-sum-of-subarray-minimums/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/Quirklogics/leet-daily/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Quirklogics/leet-daily/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -118,6 +120,7 @@
 | [0496-next-greater-element-i](https://github.com/Quirklogics/leet-daily/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Quirklogics/leet-daily/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/Quirklogics/leet-daily/tree/main/0907-sum-of-subarray-minimums/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/Quirklogics/leet-daily/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
