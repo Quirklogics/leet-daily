@@ -132,6 +132,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Quirklogics/leet-daily/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2974-minimum-number-game](https://github.com/Quirklogics/leet-daily/tree/main/2974-minimum-number-game/) | Easy |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Quirklogics/leet-daily/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Quirklogics/leet-daily/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Quirklogics/leet-daily/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Quirklogics/leet-daily/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Hash Table
@@ -144,6 +145,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/Quirklogics/leet-daily/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Quirklogics/leet-daily/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Quirklogics/leet-daily/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Quirklogics/leet-daily/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/Quirklogics/leet-daily/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Queue
 | Problem Name | Difficulty |
@@ -165,6 +167,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Quirklogics/leet-daily/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/Quirklogics/leet-daily/tree/main/2264-largest-3-same-digit-number-in-string/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Quirklogics/leet-daily/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Quirklogics/leet-daily/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Quirklogics/leet-daily/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Quirklogics/leet-daily/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Recursion
@@ -195,11 +198,13 @@
 | ------- | ------- |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Quirklogics/leet-daily/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/Quirklogics/leet-daily/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Quirklogics/leet-daily/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Quirklogics/leet-daily/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Quirklogics/leet-daily/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Quirklogics/leet-daily/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Quirklogics/leet-daily/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Quirklogics/leet-daily/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Quirklogics/leet-daily/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
