@@ -184,6 +184,7 @@
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Quirklogics/leet-daily/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Quirklogics/leet-daily/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0938-range-sum-of-bst](https://github.com/Quirklogics/leet-daily/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Quirklogics/leet-daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Quirklogics/leet-daily/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Breadth-First Search
@@ -335,9 +336,15 @@
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Quirklogics/leet-daily/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Quirklogics/leet-daily/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0938-range-sum-of-bst](https://github.com/Quirklogics/leet-daily/tree/main/0938-range-sum-of-bst/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Quirklogics/leet-daily/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Quirklogics/leet-daily/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0938-range-sum-of-bst](https://github.com/Quirklogics/leet-daily/tree/main/0938-range-sum-of-bst/) | Easy |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0938-range-sum-of-bst](https://github.com/Quirklogics/leet-daily/tree/main/0938-range-sum-of-bst/) | Easy |
 <!---LeetCode Topics End-->
