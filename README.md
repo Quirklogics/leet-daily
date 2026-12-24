@@ -55,6 +55,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/Quirklogics/leet-daily/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/Quirklogics/leet-daily/tree/main/0231-power-of-two/) | Easy |
 | [0292-nim-game](https://github.com/Quirklogics/leet-daily/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Quirklogics/leet-daily/tree/main/0319-bulb-switcher/) | Medium |
 | [0384-shuffle-an-array](https://github.com/Quirklogics/leet-daily/tree/master/0384-shuffle-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Quirklogics/leet-daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Quirklogics/leet-daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -304,6 +305,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Quirklogics/leet-daily/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Quirklogics/leet-daily/tree/main/0319-bulb-switcher/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
