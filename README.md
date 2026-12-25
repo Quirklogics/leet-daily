@@ -47,6 +47,7 @@
 | [0136-single-number](https://github.com/Quirklogics/leet-daily/tree/main/0136-single-number/) | Easy |
 | [0231-power-of-two](https://github.com/Quirklogics/leet-daily/tree/main/0231-power-of-two/) | Easy |
 | [0389-find-the-difference](https://github.com/Quirklogics/leet-daily/tree/main/0389-find-the-difference/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Quirklogics/leet-daily/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Quirklogics/leet-daily/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Quirklogics/leet-daily/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Math
@@ -59,6 +60,7 @@
 | [0384-shuffle-an-array](https://github.com/Quirklogics/leet-daily/tree/master/0384-shuffle-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Quirklogics/leet-daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Quirklogics/leet-daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Quirklogics/leet-daily/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Quirklogics/leet-daily/tree/main/1201-ugly-number-iii/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Quirklogics/leet-daily/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Quirklogics/leet-daily/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
@@ -184,6 +186,7 @@
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Quirklogics/leet-daily/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Quirklogics/leet-daily/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Quirklogics/leet-daily/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/Quirklogics/leet-daily/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Quirklogics/leet-daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Quirklogics/leet-daily/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -191,6 +194,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Quirklogics/leet-daily/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Quirklogics/leet-daily/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Quirklogics/leet-daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Quirklogics/leet-daily/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Union-Find
