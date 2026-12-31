@@ -296,6 +296,7 @@
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Quirklogics/leet-daily/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/Quirklogics/leet-daily/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Combinatorics
 | Problem Name | Difficulty |
