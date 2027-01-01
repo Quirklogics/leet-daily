@@ -279,6 +279,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/Quirklogics/leet-daily/tree/main/0278-first-bad-version/) | Easy |
 | [1201-ugly-number-iii](https://github.com/Quirklogics/leet-daily/tree/main/1201-ugly-number-iii/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/Quirklogics/leet-daily/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Rolling Hash
@@ -388,4 +389,8 @@
 | [1683-invalid-tweets](https://github.com/Quirklogics/leet-daily/tree/main/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/Quirklogics/leet-daily/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 | [1934-confirmation-rate](https://github.com/Quirklogics/leet-daily/tree/main/1934-confirmation-rate/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Quirklogics/leet-daily/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
